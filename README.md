@@ -10,7 +10,7 @@
 npm install
 ```
 
-Скопируйте `.env.example` в `.env` и подставьте свои API-ключи:
+Скопируйте `.env.example` в `.env` и подставьте API-ключи:
 
 ```bash
 cp .env.example .env
